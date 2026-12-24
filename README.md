@@ -1,17 +1,17 @@
 ![demo-kode — a German shepherd stands silhouetted against a moonlit window while a blue-gray cat sleeps beside a retro computer](assets/desk.png)
 
-I’m **Sébastien Lemieux**, a senior full-stack software engineer with more than 10 years of experience.
+**Sébastien Lemieux** · Full-stack software engineer · [LinkedIn&nbsp;↗](https://www.linkedin.com/in/s%C3%A9bastien-lemieux-86b10140/)
 
-My interests span science and engineering, from RF systems and electronic warfare to cybersecurity, cloud computing, and distributed systems.
+### <img src="assets/terminal.svg" width="30" align="absmiddle" alt=""> [cdesk](https://github.com/demo-kode/cdesk)
 
-### <img src="assets/terminal.svg" width="30" align="absmiddle" alt=""> Promoting efficient agentic engineering
+Codex can work on the API while Claude Code updates the client. You can review both changes together in the terminal, even if the code lives in separate repos.
 
-Adapting my development workflow to AI agents and building the tooling I find missing along the way.
+I built cdesk because I wanted a harness that could evolve with my approach to AI-driven development.
 
-### <img src="assets/padlock.svg" width="30" align="absmiddle" alt=""> Cyber & EW
+### <img src="assets/padlock.svg" width="30" align="absmiddle" alt=""> [Perimeter](https://github.com/demo-kode/perimeter)
 
-I’m especially interested in signal analysis and how AI can help spot unusual patterns in network traffic.
+Perimeter reports suspicious device activity and unusual traffic on home networks. It uses traffic and DNS data from OpenWrt to help spot signs of automated, AI-assisted attacks on IoT devices.
 
 ### <img src="assets/gamepad.svg" width="30" align="absmiddle" alt=""> Gaming
 
-A soft spot for old-school MMORPGs, sandbox mechanics, theorycrafting, and scripting.
+Half the fun of old-school sandbox MMORPGs is theorycrafting a build, comparing stats, and seeing how it holds up in-game. Sometimes that leads to a small tool or script.
