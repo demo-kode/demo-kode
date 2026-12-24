@@ -1,7 +1,5 @@
 ![demo-kode — a German shepherd stands silhouetted against a moonlit window while a blue-gray cat sleeps beside a retro computer](assets/desk.png)
 
-**Sébastien Lemieux** · Full-stack software engineer · [LinkedIn&nbsp;↗](https://www.linkedin.com/in/s%C3%A9bastien-lemieux-86b10140/)
-
 ### <img src="assets/terminal.svg" width="30" align="absmiddle" alt=""> [cdesk](https://github.com/demo-kode/cdesk)
 
 Codex can work on the API while Claude Code updates the client. You can review both changes together in the terminal, even if the code lives in separate repos.
