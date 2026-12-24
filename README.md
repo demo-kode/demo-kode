@@ -2,7 +2,7 @@
 
 ### <img src="assets/terminal.svg" width="30" align="absmiddle" alt=""> [cdesk](https://github.com/demo-kode/cdesk)
 
-Split tasks between agents and model levels, like a typical multi-sub harness. You can review both changes together in the terminal, even if the code lives in separate repos.
+Split tasks between agents with multiple authorized model levels automatically, like a typical multi-sub harness. You can review both changes together in the terminal, even if the code lives in separate repos.
 
 I built cdesk because I wanted a harness that could evolve with my approach to AI-driven development.
 
