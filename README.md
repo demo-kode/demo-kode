@@ -2,7 +2,9 @@
 
 ### <img src="https://raw.githubusercontent.com/demo-kode/HydraDek/main/windows/hydradek.png" width="34" align="absmiddle" alt=""> [HydraDek](https://github.com/demo-kode/HydraDek)
 
-I built HydraDek to run Codex and Claude Code side by side in the terminal with my existing subscriptions.
+Split tasks between agents with multiple authorized model levels automatically, like a typical multi-sub harness. You can review both changes together in the terminal, even if the code lives in separate repos.
+
+I built HydraDek because I wanted a harness that could evolve with my approach to AI-driven development.
 
 Run `hdek` in your repos folder. The harness routes work to the models you choose, keeps parallel tasks in separate Git worktrees and brings changes from multiple repos into one review.
 
