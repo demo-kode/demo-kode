@@ -13,3 +13,5 @@ Perimeter reports suspicious device activity and unusual traffic on home network
 ### <img src="assets/gamepad.svg" width="30" align="absmiddle" alt=""> Gaming
 
 Half the fun of old-school sandbox MMORPGs is theorycrafting a build, comparing stats, and seeing how it holds up in-game. Sometimes that leads to a small tool or script.
+
+[KlipIt](https://github.com/demo-kode/KlipIt) (private) lets me save the last 30 seconds of gameplay or record a full session with separate audio tracks.
